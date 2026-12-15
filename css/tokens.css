@@ -1,0 +1,75 @@
+:root {
+  color-scheme: light;
+  --brand-navy: #102840;
+  --brand-navy-soft: #173b5b;
+  --brand-blue: #0080c0;
+  --brand-blue-dark: #006fa8;
+  --brand-blue-tint: #eaf5fb;
+  --brand-teal: #148a91;
+  --brand-teal-tint: #eaf5f4;
+  --page-bg: #f4f7fa;
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+  --text-primary: #172b3d;
+  --text-secondary: #607184;
+  --text-muted: #8795a4;
+  --border: #e2e8ef;
+  --border-strong: #d4dee8;
+  --success: #198267;
+  --success-bg: #eaf7f2;
+  --warning: #a66b10;
+  --warning-bg: #fff5df;
+  --danger: #b34545;
+  --danger-bg: #fff0ef;
+  --info: #1879ad;
+  --info-bg: #eaf5fb;
+  --sidebar-bg: #102840;
+  --sidebar-text: #c6d1dd;
+  --sidebar-muted: #8295a7;
+  --shadow-sm: 0 2px 8px rgb(16 40 64 / 5%);
+  --shadow-md: 0 12px 32px rgb(16 40 64 / 9%);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --font-body: "Segoe UI", Arial, sans-serif;
+  --font-heading: "Segoe UI", Arial, sans-serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --sidebar-width: 264px;
+  --topbar-height: 70px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --page-bg: #101c28;
+  --surface: #172635;
+  --surface-muted: #1c2d3d;
+  --text-primary: #e7edf3;
+  --text-secondary: #b2c0cd;
+  --text-muted: #8b9cab;
+  --border: #2a3d4e;
+  --border-strong: #3a5062;
+  --brand-blue-tint: #19364a;
+  --brand-teal-tint: #1b3a3a;
+  --success-bg: #173a34;
+  --warning-bg: #44381e;
+  --danger-bg: #452929;
+  --info-bg: #19364a;
+  --sidebar-bg: #0c1a28;
+  --shadow-sm: 0 2px 8px rgb(0 0 0 / 15%);
+  --shadow-md: 0 12px 32px rgb(0 0 0 / 25%);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--page-bg); color: var(--text-primary); font-family: var(--font-body); font-size: 14px; line-height: 1.5; transition: background-color .2s ease, color .2s ease; }
+button, input, select { font: inherit; }
+button { color: inherit; }
+::selection { color: #fff; background: var(--brand-blue); }
+:focus-visible { outline: 3px solid rgb(0 128 192 / 35%); outline-offset: 2px; }

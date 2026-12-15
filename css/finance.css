@@ -1,0 +1,4 @@
+.finance-cards { margin-bottom: 15px; }
+.finance-action { margin-bottom: 12px; }
+.month-picker { display: flex; align-items: center; gap: 8px; color: var(--text-secondary); font-size: 11px; }
+.month-picker .text-input, .page-header-actions > .text-input { width: auto; }
