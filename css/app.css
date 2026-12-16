@@ -1,0 +1,43 @@
+.welcome-panel { min-height: 226px; position: relative; overflow: hidden; display: flex; align-items: center; border-radius: var(--radius-lg); padding: 30px 34px; color: #fff; background: linear-gradient(110deg, #102840 0%, #153c5a 62%, #155b7b 100%); box-shadow: var(--shadow-md); }
+.welcome-copy { max-width: 520px; position: relative; z-index: 1; }
+.welcome-kicker { color: #77c9e8; font-size: 9px; font-weight: 800; letter-spacing: .14em; }
+.welcome-copy h2 { max-width: 480px; margin: 8px 0 7px; font-family: var(--font-heading); font-size: clamp(22px, 2.7vw, 29px); line-height: 1.2; letter-spacing: -.04em; }
+.welcome-copy p { max-width: 490px; margin: 0 0 17px; color: #c9d8e4; font-size: 11px; line-height: 1.7; }
+.welcome-copy .button { min-height: 35px; font-size: 11px; }
+.welcome-art { width: 310px; height: 310px; position: absolute; top: -36px; right: 5%; opacity: .95; }
+.art-orbit { position: absolute; inset: 26px; border: 1px solid rgb(122 206 235 / 22%); border-radius: 50%; }
+.orbit-two { inset: 63px; border-color: rgb(122 206 235 / 35%); }
+.art-core { width: 108px; height: 108px; position: absolute; top: 101px; left: 101px; display: grid; place-items: center; border: 1px solid rgb(122 206 235 / 46%); border-radius: 25px; color: #7ed5f0; background: rgb(255 255 255 / 5%); box-shadow: 0 0 42px rgb(0 128 192 / 26%); transform: rotate(45deg); }
+.art-core::after { width: 26px; height: 26px; border: 1px solid #8bdcf1; border-radius: 50%; background: rgb(126 213 240 / 14%); content: ""; }
+.art-core i { width: 22px; height: 1px; position: absolute; right: -23px; background: #64c6e6; }
+.art-core i:nth-of-type(2) { top: 28px; right: auto; bottom: auto; left: -23px; }
+.art-core i:nth-of-type(3) { top: auto; right: auto; bottom: 12px; left: -23px; }
+.art-node { width: 8px; height: 8px; position: absolute; border: 1px solid #8bdcf1; border-radius: 50%; background: #1a5775; box-shadow: 0 0 0 4px rgb(126 213 240 / 10%); }
+.node-one { top: 47px; left: 153px; }.node-two { top: 150px; right: 34px; }.node-three { bottom: 43px; left: 65px; }
+.summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 17px 0; }
+.summary-card { min-height: 126px; position: relative; border: 1px solid var(--border); border-radius: var(--radius-md); padding: 16px; background: var(--surface); box-shadow: var(--shadow-sm); }
+.summary-icon { width: 30px; height: 30px; display: grid; place-items: center; margin-bottom: 11px; border-radius: 7px; font-size: 16px; }
+.icon-blue { color: var(--brand-blue); background: var(--brand-blue-tint); }.icon-teal { color: var(--brand-teal); background: var(--brand-teal-tint); }.icon-slate { color: #697d90; background: var(--surface-muted); }
+.summary-label { position: absolute; top: 22px; left: 56px; color: var(--text-muted); font-size: 9px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.summary-card h3 { margin: 0 0 3px; font-family: var(--font-heading); font-size: 13px; font-weight: 700; }
+.summary-card p { margin: 0; color: var(--text-secondary); font-size: 10px; line-height: 1.5; }
+.module-list { display: grid; }
+.module-row { min-height: 43px; display: grid; grid-template-columns: 25px 1fr auto; align-items: center; gap: 9px; border-top: 1px solid var(--border); }
+.module-symbol { width: 23px; height: 23px; display: grid; place-items: center; border-radius: 5px; color: var(--brand-blue); background: var(--brand-blue-tint); font-size: 12px; }
+.module-name { color: var(--text-primary); font-size: 11px; font-weight: 600; }
+.module-state { color: var(--text-muted); font-size: 9px; }
+.component-block { border-top: 1px solid var(--border); padding: 14px 0 12px; }
+.component-label { margin-bottom: 9px; color: var(--text-muted); font-size: 9px; font-weight: 800; letter-spacing: .1em; }
+.button-row, .badge-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.button-row .button { min-height: 34px; font-size: 11px; }
+.preview-form { display: grid; gap: 7px; }
+.preview-form .field-label { margin: 0; }
+.preview-form .text-input, .preview-form .select-input { min-height: 36px; font-size: 11px; }
+.form-row { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 9px; margin-top: 3px; }
+.form-row > div { min-width: 0; }
+.submit-button { min-height: 36px; font-size: 10px; }
+.field-message { min-height: 14px; color: var(--success); font-size: 10px; }
+.field-message.is-error { color: var(--danger); }
+.status-preview { padding-bottom: 2px; }
+.badge-row { gap: 6px; }
+.loading-preview { padding-bottom: 2px; }
